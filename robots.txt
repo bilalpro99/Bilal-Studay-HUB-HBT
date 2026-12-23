@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bilalpro99.github.io/Bilal-Studay-HUB-HBT/sitemap.xml
